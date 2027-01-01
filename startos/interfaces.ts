@@ -8,7 +8,7 @@ export const setInterfaces = sdk.setupInterfaces(async ({ effects }) => {
   const ui = sdk.createInterface(effects, {
     name: 'Web UI',
     id: 'ui',
-    description: 'The live rental price',
+    description: 'The cheapest way to get XBT, live',
     type: 'ui',
     masked: false,
     schemeOverride: null,

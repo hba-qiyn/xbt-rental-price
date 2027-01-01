@@ -1,23 +1,26 @@
-# XBT Rental Price
+# XBT Compass
 
-Works out the most to pay for rented BLAKE2b hashrate, from live figures. Packaged for StartOS 0.4.2 (SDK 4.1.0).
+Compares what one XBT costs by renting BLAKE2b hashrate, mining at home or buying it, from live figures. Packaged for StartOS 0.4.2 (SDK 4.1.0).
 
-- `rental_price.py`: the whole app, Python standard library only.
+- `xbt_compass.py`: the whole app, Python standard library only.
 - `startos/`: the StartOS package. One volume, `main`, holds `settings.json` and is backed up. The page is on port 7154.
 
 ## Where figures come from
 
 | Figure | Source | If that fails |
 | --- | --- | --- |
-| XBT price (highest bid) | NonKYC | xbt.live |
+| XBT price (lowest ask) | NonKYC | xbt.live |
+| Dollars to pounds | Kraken | Coinbase |
 | BTC price | Coinbase | Kraken |
-| Difficulty, next change, fees | mempool.guide | mempool.kilombino.com |
+| Difficulty, height, fees | mempool.kilombino.com | BlakeStack |
 | Rental prices | MiningRigRentals | none |
+
+Any of the prices and the network can also be typed by hand on the page.
 
 ## Run and test
 
-    python3 rental_price.py        # http://localhost:7154
-    python3 test_rental_price.py
+    python3 xbt_compass.py        # http://localhost:7154
+    python3 test_xbt_compass.py
 
 ## Build the package
 

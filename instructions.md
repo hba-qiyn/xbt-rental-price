@@ -1,19 +1,20 @@
-# XBT Rental Price
+# XBT Compass
 
-Start it and open its **Web UI**. Figures update every minute while the service runs, and the page keeps itself up to date.
+Start it and open its **Web UI**. The biggest word on the page is the cheapest way to get XBT now: rent, mine or buy. Figures update every minute.
 
-## Using it with MRR Command Center
+## Your figures
 
-- **Maximum price** goes in the auto-rent maximum price, which excludes MRR's fee.
-- **With MRR's fee** is for a price alert that includes the fee.
+Check your electricity price and miners under **Your miners**, and open **Your figures** to check your fees. Changes are saved on your server as you type, and every device sees them.
 
-This app does not change Command Center for you.
+To use your own price instead of a live one, open **Live figures** and type it beside the live one. Empty the box to go back to the live price.
+
+## Renting
+
+The comparison uses the average of the last 10 rentals, as a single rental can be unusually cheap or dear. The coloured bar shows what renting saves compared with buying. Slide along it to see the saving at any price; at 0%, renting costs the same as buying. Its prices include MRR's fee. The price before the fee is shown above the bar: use that one for the auto-rent maximum in MRR Command Center. This app does not change Command Center for you.
 
 ## Good to know
 
-- Set the **discount** you want over buying XBT outright. It matters most: newly mined XBT is locked for about 180 days, so its price can fall before you can sell.
-- Check the **pool fee**, **hashrate delivered** and **cost to sell**. They start as guesses.
+- Mining at home counts electricity only, not what the miner cost.
+- What you mine or rent is an average. Luck can move it a lot on a short rental.
 - The cheapest rig listed may be small, offline or unreliable. Check the rig before renting.
-- What you earn is an average. Luck can move it a lot on a short rental.
-- If a figure has not updated for 10 minutes, the page says so and stops giving advice.
 - There is no password. Anyone who can open the page can change its settings, so don't make it public.

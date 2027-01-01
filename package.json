@@ -1,5 +1,5 @@
 {
-  "name": "xbt-rental-price-startos",
+  "name": "xbt-compass-startos",
   "scripts": {
     "build": "rm -rf ./javascript && ncc build startos/index.ts -o ./javascript",
     "check": "tsc --noEmit"

@@ -2,7 +2,7 @@ import { sdk } from './sdk'
 import { uiPort } from './utils'
 
 export const main = sdk.setupMain(async ({ effects }) =>
-  sdk.Daemons.of(effects).addDaemon('price', {
+  sdk.Daemons.of(effects).addDaemon('compass', {
     subcontainer: sdk.SubContainer.of(
       effects,
       { imageId: 'main' },
@@ -12,7 +12,7 @@ export const main = sdk.setupMain(async ({ effects }) =>
         mountpoint: '/data',
         readonly: false,
       }),
-      'price',
+      'compass',
     ),
     exec: {
       command: sdk.useEntrypoint(),
