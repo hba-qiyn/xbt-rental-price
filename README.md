@@ -21,4 +21,4 @@ Works out the most to pay for rented BLAKE2b hashrate, from live figures. Packag
 
 ## Build the package
 
-    PATH=$PWD/../bin:$PATH BUILDX_BUILDER=start9 make x86
+    PATH=$PWD/../../bin:$PATH BUILDX_BUILDER=start9 make x86
