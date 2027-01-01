@@ -4,9 +4,9 @@ export const manifest = setupManifest({
   id: 'xbt-compass',
   title: 'XBT Compass',
   license: 'mit',
-  packageRepo: 'https://github.com/hba-qiyn/xbt-rental-price',
-  upstreamRepo: 'https://github.com/hba-qiyn/xbt-rental-price',
-  marketingUrl: 'https://github.com/hba-qiyn/xbt-rental-price',
+  packageRepo: 'https://github.com/hba-qiyn/xbt-compass',
+  upstreamRepo: 'https://github.com/hba-qiyn/xbt-compass',
+  marketingUrl: 'https://github.com/hba-qiyn/xbt-compass',
   donationUrl: null,
   description: {
     short: { en_US: 'The cheapest way to get XBT: rent, mine or buy' },
